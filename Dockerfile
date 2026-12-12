@@ -8,7 +8,7 @@ RUN if [ -f package-lock.json ]; then npm ci; else npm install; fi
 COPY ui ./
 RUN npm run build
 
-FROM golang:1.23-alpine AS api-builder
+FROM golang:1.27.5-alpine AS api-builder
 WORKDIR /app
 COPY go.mod go.sum ./
 RUN go mod download
