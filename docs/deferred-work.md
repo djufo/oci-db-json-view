@@ -1,20 +1,6 @@
 # Deferred work: what is parked here and why
 
-Owner rulings 2026-10-30
-(`/engineering/refs/owner-rulings.md#concerns-not-fixes-20261030`): our
-products are in demo. Work that a demo does not need, while the feature
-already works, is **recorded, not built**. Building it now is
-over-engineering. One file per item keeps it findable when we come back to it.
-
-## Who this applies to
-
-- **Precise (nothing is parked; fix as found):** Score, and in EMIBS every
-  path of Agent Guild, Auth, AuthZ or Files: `agent-guild`,
-  `emibs-svc-auth`, `emibs-svc-authz`, `emibs-svc-files`, `emibs-files-ui`,
-  and the shared packages `emibs-auth-browser`, `emibs-auth-go`,
-  `emibs-files-go`, `files-client`, `files-mfe`, `files-ui-core`,
-  `files-viewers`. A change that touches any of these is precise as a whole.
-- **Demo-grade (park here):** everything else.
+One file per item keeps it findable when we come back to it.
 
 ## Never parked, in any project
 
@@ -31,10 +17,6 @@ over-engineering. One file per item keeps it findable when we come back to it.
 | `test-gaps/` | Proofs a working feature lacks. | concurrent writes, save → reopen → read, edge cases, browser end-to-end checks |
 | `resilience/` | Recovery and operations hardening. | retries, idempotency, crash recovery, backup and restore drills, monitoring, alerts, logging gaps |
 | `compliance/` | Needed before real users, not for a demo. | GDPR records and retention, consent texts, accessibility, legal pages |
-
-Reviewers record these items as files instead of requesting changes. A
-finding that only says "this could be bigger, faster, safer or better
-proven" belongs here.
 
 ## One file per item
 
